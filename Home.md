@@ -1,1 +1,1 @@
-Welcome to the js-study wiki!
+# 1주차(7~)
